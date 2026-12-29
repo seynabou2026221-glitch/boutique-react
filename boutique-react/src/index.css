@@ -13,3 +13,4 @@ button:disabled { cursor: not-allowed; }
 .total { border-top: 1px solid #e5e7eb; padding-top: 8px; }
 @media (max-width: 700px) { .page { grid-template-columns: 1fr; } }
 .panier li button { margin-left: 6px; }
+
