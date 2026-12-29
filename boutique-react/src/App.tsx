@@ -8,8 +8,12 @@ import { catalogue } from "./donnees"; // adapte le chemin selon ton projet
 export function App() {
   return (
     <>
-      <Entete />
-      <CarteProduit produit={catalogue[0]} />
-    </>
-  );
-}
+      import { CarteProduit } from "./components/CarteProduit.tsx";
+
+// dans App :
+return (
+  <>
+    <Entete nombreArticles={0} />
+    <CarteProduit produit={catalogue[0]} />
+  </>
+);

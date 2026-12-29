@@ -1,9 +1,9 @@
 import type { Produit } from "../types.ts";
 import { formatPrix } from "../outils.ts";
 
-interface CarteProduitProps {
+type CarteProduitProps = {
   produit: Produit;
-}
+};
 
 export function CarteProduit({ produit }: CarteProduitProps) {
   const epuise = produit.stock === 0;
